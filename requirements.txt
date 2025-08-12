@@ -1,0 +1,10 @@
+transformers
+datasets 
+accelerate 
+peft 
+bitsandbytes 
+safetensors 
+huggingface_hub 
+trl 
+wandb
+unicorn
